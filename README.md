@@ -89,20 +89,6 @@ public class Developer
 
 **Also building:** `BETA Pro` · `TSMA Pro`
 
-## GitHub Statistics
-
-<div align="center">
-
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=adnvnnn&show_icons=true&hide_border=true&include_all_commits=true&bg_color=24272B&title_color=D6FCBB&icon_color=BDFCBB&text_color=E2F0FA"
-    width="100%" />
-
-  <br />
-
-  [![GitRanks](https://gitranks.com/badge/user/adnvnnn/rank.svg)](https://gitranks.com/profile/adnvnnn)
-
-</div>
-
 
 
 ## Connect With Me
